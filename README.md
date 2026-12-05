@@ -99,8 +99,8 @@ huffman_coding(text)
 ---
 
 ## DEVELOPED BY
-## NAME : JINITH KUMAR V
-## REGISTER NO : 212225040157
+## NAME : SIVANTH T
+## REGISTER NO : 212225240150
 
 ## Output
 
